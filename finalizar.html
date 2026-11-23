@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finalizar compra | Agricultura de Precisión</title>
+  <link rel="icon" type="image/svg+xml" href="img/dron.svg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="salto" href="#contenido">Ir al contenido</a>
+<header class="encabezado">
+  <div class="contenedor barra-nav">
+    <a class="logo" href="index.html" aria-label="Agricultura de Precisión, inicio">
+      <img src="img/dron.svg" width="52" height="52" alt="">
+    </a>
+    <nav aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="index.html#quienes-somos">Quiénes somos</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="index.html#ofertas">Ofertas</a></li>
+        <li><a href="index.html#clientes">Clientes</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a class="icono-carrito" href="finalizar.html" aria-current="page">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Carrito <span id="contador-carrito" class="contador" aria-live="polite">0</span>
+        </a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido" class="contenedor pagina-interior">
+  <h1 class="titulo-seccion">Finalizar compra</h1>
+  <div class="bloque-checkout">
+    <section class="resumen-carrito" aria-labelledby="titulo-carrito">
+      <h2 id="titulo-carrito">Tu carrito</h2>
+      <div id="lista-carrito"></div>
+      <p class="total">Total a pagar: <span id="total-carrito" aria-live="polite">$0,00</span></p>
+    </section>
+    <form id="formulario-compra" class="formulario-compra" autocomplete="off">
+      <h2>Datos de pago</h2>
+      <p class="nota">Compra simulada. Usá datos y tarjetas de prueba.</p>
+
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" placeholder="Ej. Juan Martinez" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Ej. juanmartinez@mail.com" required>
+
+      <label for="tarjeta">Tarjeta</label>
+      <input type="text" id="tarjeta" inputmode="numeric" placeholder="Ej. 4242 4242 4242 4242" aria-describedby="marca-tarjeta" required>
+      <p id="marca-tarjeta" role="status" class="nota">Visa, Mastercard o American Express</p>
+
+      <label for="cuotas">Cuotas sin interés</label>
+      <select id="cuotas">
+        <option value="0">Sin cuotas</option>
+        <option value="6">6 cuotas</option>
+        <option value="12">12 cuotas</option>
+        <option value="18">18 cuotas</option>
+      </select>
+
+      <button id="pagar" class="boton" type="submit" disabled>Pagar</button>
+      <p id="estado-compra" class="nota" role="status"></p>
+    </form>
+  </div>
+</main>
+<footer>
+  <div class="contenedor footer-columnas">
+    <div class="columna">
+      <h2>Agricultura de Precisión</h2>
+      <p>Tienda de tecnología e insumos para medir, monitorear y gestionar cada sector del campo.</p>
+    </div>
+    <div class="columna">
+      <h2>Contacto</h2>
+      <ul>
+        <li><a href="mailto:bmrcampana@gmail.com">bmrcampana@gmail.com</a></li>
+        <li><a href="tel:+541145550001">+54 11 4555-0001</a></li>
+        <li><a href="https://wa.me/5491145550003">+54 9 11 4555-0003</a></li>
+        <li>Obelisco, CABA · Argentina</li>
+      </ul>
+    </div>
+    <div class="columna">
+      <h2>Seguinos</h2>
+      <p>@Agricultura_Presicion</p>
+      <div class="redes" aria-label="Redes sociales">
+        <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://x.com/" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+        <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://wa.me/5491145550003" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+  <p class="copyright">&copy; 2026 Agricultura de Precisión</p>
+</footer>
+<dialog id="confirmacion" aria-labelledby="titulo-confirmacion">
+  <form method="dialog">
+    <h2 id="titulo-confirmacion"></h2>
+    <p id="texto-confirmacion"></p>
+    <div class="acciones-modal">
+      <button class="boton boton-secundario" value="cancelar" autofocus>Cancelar</button>
+      <button class="boton" id="aceptar-confirmacion" value="aceptar">Confirmar</button>
+    </div>
+  </form>
+</dialog>
+<template id="plantilla-carrito">
+  <article class="item-carrito">
+    <button type="button"><span aria-hidden="true">×</span></button>
+    <div class="item-foto"></div>
+    <div>
+      <h3 class="item-nombre"></h3>
+      <p class="item-cantidad"></p>
+      <div class="precios"></div>
+    </div>
+  </article>
+</template>
+<template id="plantilla-vacio">
+  <p class="carrito-vacio">Tu carrito está vacío. <a href="productos.html">Ver productos</a></p>
+</template>
+<script src="https://cdn.jsdelivr.net/npm/cleave.js@1.6.0/dist/cleave.min.js" defer></script>
+<script src="js/carrito.js" defer></script>
+<script src="js/finalizar.js" defer></script>
+</body>
+</html>

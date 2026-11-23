@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Productos | Agricultura de Precisión</title>
+  <link rel="icon" type="image/svg+xml" href="img/dron.svg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="salto" href="#contenido">Ir al contenido</a>
+<header class="encabezado">
+  <div class="contenedor barra-nav">
+    <a class="logo" href="index.html" aria-label="Agricultura de Precisión, inicio">
+      <img src="img/dron.svg" width="52" height="52" alt="">
+    </a>
+    <nav aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="index.html#quienes-somos">Quiénes somos</a></li>
+        <li><a href="productos.html" aria-current="page">Productos</a></li>
+        <li><a href="index.html#ofertas">Ofertas</a></li>
+        <li><a href="index.html#clientes">Clientes</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a class="icono-carrito" href="finalizar.html">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Carrito <span id="contador-carrito" class="contador" aria-live="polite">0</span>
+        </a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido" class="contenedor pagina-interior">
+  <h1 class="titulo-seccion">Productos</h1>
+  <div class="bloque-catalogo">
+    <form id="filtros" class="filtros">
+      <h2>Filtrar productos</h2>
+      <fieldset>
+        <legend>Rango de precio</legend>
+        <div class="rango">
+          <label>Desde ($)<input id="precio-min" type="number" min="0" max="600000" step="any" value="0"></label>
+          <label>Hasta ($)<input id="precio-max" type="number" min="0" max="600000" step="any" value="600000"></label>
+        </div>
+      </fieldset>
+      <label for="categoria-filtro">Categoría</label>
+      <select id="categoria-filtro"><option value="">Todas las categorías</option></select>
+      <label for="marca-filtro">Marca</label>
+      <select id="marca-filtro"><option value="">Todas las marcas</option></select>
+      <button type="reset" class="boton boton-secundario">Limpiar filtros</button>
+    </form>
+    <section aria-label="Resultados del catálogo">
+      <p id="estado-productos" role="status">Cargando productos…</p>
+      <div id="grilla-productos" class="grilla-productos"></div>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="contenedor footer-columnas">
+    <div class="columna">
+      <h2>Agricultura de Precisión</h2>
+      <p>Tienda de tecnología e insumos para medir, monitorear y gestionar cada sector del campo.</p>
+    </div>
+    <div class="columna">
+      <h2>Contacto</h2>
+      <ul>
+        <li><a href="mailto:bmrcampana@gmail.com">bmrcampana@gmail.com</a></li>
+        <li><a href="tel:+541145550001">+54 11 4555-0001</a></li>
+        <li><a href="https://wa.me/5491145550003">+54 9 11 4555-0003</a></li>
+        <li>Obelisco, CABA · Argentina</li>
+      </ul>
+    </div>
+    <div class="columna">
+      <h2>Seguinos</h2>
+      <p>@Agricultura_Presicion</p>
+      <div class="redes" aria-label="Redes sociales">
+        <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://x.com/" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+        <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://wa.me/5491145550003" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+  <p class="copyright">&copy; 2026 Agricultura de Precisión</p>
+</footer>
+<template id="plantilla-producto">
+  <article class="card">
+    <div class="foto-producto"></div>
+    <div class="card-info">
+      <p class="categoria"></p>
+      <h3></h3>
+      <p class="descripcion"></p>
+      <div class="precios"></div>
+      <p class="cuotas-producto" hidden></p>
+      <button type="button">
+        <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>
+        <span>Agregar al carrito</span>
+      </button>
+    </div>
+  </article>
+</template>
+<p id="aviso-carrito" class="solo-lectores" role="status"></p>
+<script src="js/productos.js" defer></script>
+<script src="js/carrito.js" defer></script>
+<script src="js/index.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "nombre": "Estación meteorológica Campo 5",
+    "categoria": "Sensores",
+    "marca": "Lote Sur",
+    "descripcion": "Monitoreá temperatura, humedad, lluvia y viento desde un mismo punto.",
+    "precio": 218000,
+    "precioAnterior": 268000,
+    "cuotas": 18,
+    "imagen": "img/estacion.svg"
+  },
+  {
+    "id": 2,
+    "nombre": "Kit de aplicación dirigida",
+    "categoria": "Maquinaria",
+    "marca": "Surco",
+    "descripcion": "Juego de boquillas y soportes para regular el caudal de aplicación por sector.",
+    "precio": 142500,
+    "precioAnterior": 175000,
+    "cuotas": 6,
+    "imagen": "img/kit.svg"
+  },
+  {
+    "id": 3,
+    "nombre": "Corrector de pH Gota 5 L",
+    "categoria": "Agroquímico",
+    "marca": "Raíz",
+    "descripcion": "Corrector líquido para acondicionar el agua de aplicación.",
+    "precio": 42000,
+    "precioAnterior": 52000,
+    "cuotas": 6,
+    "imagen": "img/bidon.svg"
+  },
+  {
+    "id": 4,
+    "nombre": "Sensor de humedad Terra",
+    "categoria": "Sensores",
+    "marca": "Lote Sur",
+    "descripcion": "Sonda para comparar la humedad del suelo a distintas profundidades.",
+    "precio": 86500,
+    "precioAnterior": null,
+    "cuotas": null,
+    "imagen": "img/sensor.svg"
+  },
+  {
+    "id": 5,
+    "nombre": "Receptor GNSS Sendero",
+    "categoria": "Maquinaria",
+    "marca": "Surco",
+    "descripcion": "Receptor de posicionamiento para registrar recorridos y ubicar lotes.",
+    "precio": 312000,
+    "precioAnterior": null,
+    "cuotas": null,
+    "imagen": "img/gnss.svg"
+  },
+  {
+    "id": 6,
+    "nombre": "Cámara multiespectral Prado",
+    "categoria": "Maquinaria",
+    "marca": "Lote Sur",
+    "descripcion": "Sensor óptico para observar diferencias de vigor dentro del lote.",
+    "precio": 548000,
+    "precioAnterior": null,
+    "cuotas": null,
+    "imagen": "img/camara.svg"
+  },
+  {
+    "id": 7,
+    "nombre": "Coadyuvante Foliar 1 L",
+    "categoria": "Agroquímico",
+    "marca": "Raíz",
+    "descripcion": "Coadyuvante para mejorar la cobertura de las aplicaciones foliares.",
+    "precio": 28700,
+    "precioAnterior": null,
+    "cuotas": null,
+    "imagen": "img/botella.svg"
+  },
+  {
+    "id": 8,
+    "nombre": "Medidor portátil de pH",
+    "categoria": "Sensores",
+    "marca": "Raíz",
+    "descripcion": "Medí el pH de muestras de agua en el campo.",
+    "precio": 59000,
+    "precioAnterior": null,
+    "cuotas": null,
+    "imagen": "img/medidor.svg"
+  },
+  {
+    "id": 9,
+    "nombre": "Controlador de secciones Hilera",
+    "categoria": "Maquinaria",
+    "marca": "Surco",
+    "descripcion": "Módulo para abrir y cerrar secciones del equipo desde la cabina.",
+    "precio": 375000,
+    "precioAnterior": null,
+    "cuotas": null,
+    "imagen": "img/controlador.svg"
+  }
+]

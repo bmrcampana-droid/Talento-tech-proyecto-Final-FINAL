@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agricultura de Precisión</title>
+  <link rel="icon" type="image/svg+xml" href="img/dron.svg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="salto" href="#contenido">Ir al contenido</a>
+<header class="encabezado">
+  <div class="contenedor barra-nav">
+    <a class="logo" href="index.html" aria-label="Agricultura de Precisión, inicio">
+      <img src="img/dron.svg" width="52" height="52" alt="">
+    </a>
+    <nav aria-label="Navegación principal">
+      <ul class="menu">
+        <li><a href="index.html#quienes-somos">Quiénes somos</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="index.html#ofertas">Ofertas</a></li>
+        <li><a href="index.html#clientes">Clientes</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a class="icono-carrito" href="finalizar.html">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Carrito <span id="contador-carrito" class="contador" aria-live="polite">0</span>
+        </a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+  <section id="quienes-somos" class="hero" aria-labelledby="titulo-inicio">
+    <div class="contenedor hero-interior">
+      <div class="hero-titulo">
+        <h1 id="titulo-inicio">Agricultura de Precisión</h1>
+        <a class="boton boton-claro" href="productos.html">Ver productos</a>
+      </div>
+      <div class="carrusel educativo" data-carrusel aria-label="Quiénes somos">
+        <div class="encabezado-carrusel"><h2>Quiénes somos</h2><div class="controles">
+          <button type="button" data-anterior aria-label="Anterior"><span aria-hidden="true">‹</span></button>
+          <button type="button" data-siguiente aria-label="Siguiente"><span aria-hidden="true">›</span></button>
+        </div></div>
+        <div class="pista" data-pista>
+          <article class="ficha">
+            <h3>¿Qué es la agricultura de precisión?</h3>
+            <p>Es un sistema de gestión agrícola que usa tecnologías digitales para medir y tratar las diferencias de cada sector del terreno.</p>
+          </article>
+          <article class="ficha" hidden>
+            <h3>Principales beneficios</h3>
+            <ul>
+              <li><strong>Ahorro de insumos.</strong> Aplica recursos solo donde se necesitan.</li>
+              <li><strong>Menor impacto ambiental.</strong> Reduce el desperdicio de recursos y las emisiones contaminantes.</li>
+              <li><strong>Mayor rentabilidad.</strong> Baja los costos operativos y aumenta la productividad por hectárea.</li>
+            </ul>
+          </article>
+          <article class="ficha" hidden>
+            <h3>Tecnologías clave</h3>
+            <ul>
+              <li><strong>GPS y GNSS.</strong> Guían la maquinaria agrícola y reducen los solapes.</li>
+              <li><strong>Sensores remotos y drones.</strong> Capturan imágenes multiespectrales y datos para detectar plagas o estrés hídrico.</li>
+              <li><strong>Big Data e inteligencia artificial.</strong> Analizan datos para generar mapas de prescripción a tasa variable.</li>
+              <li><strong>Sensores de suelo (IoT).</strong> Miden humedad, temperatura y nutrientes como el nitrógeno en tiempo real.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ofertas" class="contenedor seccion" aria-labelledby="titulo-ofertas">
+    <div class="carrusel" data-carrusel>
+      <div class="encabezado-carrusel"><h2 id="titulo-ofertas" class="titulo-seccion">Ofertas</h2><div class="controles">
+          <button type="button" data-anterior aria-label="Anterior"><span aria-hidden="true">‹</span></button>
+          <button type="button" data-siguiente aria-label="Siguiente"><span aria-hidden="true">›</span></button>
+          <button type="button" data-pausa aria-label="Pausar reproducción automática">Pausar</button>
+        </div></div>
+      <div id="pista-ofertas" class="pista-ofertas" data-pista></div>
+      <p id="estado-ofertas" role="status">Cargando ofertas…</p>
+    </div>
+  </section>
+
+  <section id="productos" class="contenedor seccion" aria-labelledby="titulo-productos">
+    <div class="encabezado-carrusel">
+      <h2 id="titulo-productos" class="titulo-seccion">Nuestros productos</h2>
+      <a class="enlace-catalogo" href="productos.html">Ver catálogo completo</a>
+    </div>
+    <p id="estado-productos" role="status">Cargando productos…</p>
+    <div id="grilla-productos" class="grilla-productos"></div>
+  </section>
+
+  <section id="clientes" class="franja-clientes" aria-labelledby="titulo-clientes">
+    <div class="contenedor seccion carrusel" data-carrusel>
+      <div class="encabezado-carrusel"><h2 id="titulo-clientes" class="titulo-seccion">Clientes</h2><div class="controles">
+          <button type="button" data-anterior aria-label="Anterior"><span aria-hidden="true">‹</span></button>
+          <button type="button" data-siguiente aria-label="Siguiente"><span aria-hidden="true">›</span></button>
+          <button type="button" data-pausa aria-label="Pausar reproducción automática">Pausar</button>
+        </div></div>
+      <div class="pista-opiniones" data-pista>
+        <article class="opinion">
+          <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+          <blockquote>«Con el sensor de humedad pudimos ajustar mejor el riego en los sectores más secos.»</blockquote>
+          <p class="persona"><strong>Lucía Benítez</strong> · Pergamino</p>
+        </article>
+        <article class="opinion">
+          <p class="estrellas" aria-label="4 de 5 estrellas">★★★★☆</p>
+          <blockquote>«El receptor GNSS nos ayudó a registrar las pasadas y evitar superposiciones.»</blockquote>
+          <p class="persona"><strong>Martín Aguirre</strong> · Junín</p>
+        </article>
+        <article class="opinion">
+          <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+          <blockquote>«La estación meteorológica nos facilita decidir cuándo salir a trabajar al lote.»</blockquote>
+          <p class="persona"><strong>Valeria Gómez</strong> · Venado Tuerto</p>
+        </article>
+      </div>
+      <p class="nota">Opiniones ficticias para el proyecto.</p>
+    </div>
+  </section>
+  <section id="contacto" class="contenedor seccion">
+    <h2 class="titulo-seccion">Nuestra ubicación y contacto</h2>
+
+    <div class="bloque-contacto">
+
+      <!-- Columna de datos -->
+      <div class="datos-contacto">
+        <h3>Local central</h3>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> Av. 9 de Julio s/n, Obelisco - CABA</li>
+          <li><i class="fa-solid fa-clock"></i> Lunes a sábados de 10 a 20 hs</li>
+        </ul>
+
+        <h3>Teléfonos</h3>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> Ventas: <a href="tel:+541145550001">+54 11 4555-0001</a></li>
+          <li><i class="fa-solid fa-headset"></i> Posventa: <a href="tel:+541145550002">+54 11 4555-0002</a></li>
+          <li><i class="fa-brands fa-whatsapp"></i> WhatsApp: <a href="tel:+5491145550003">+54 9 11 4555-0003</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:bmrcampana@gmail.com">bmrcampana@gmail.com</a></li>
+        </ul>
+        <p class="nota">Dirección y teléfonos de ejemplo.</p>
+      </div>
+
+      <!-- Columna del mapa: iframe de Google Maps  -->
+      <div class="mapa">
+        <iframe
+          src="https://www.google.com/maps?q=Obelisco%20de%20Buenos%20Aires&z=16&output=embed"
+          title="Mapa del Obelisco de Buenos Aires"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="contenedor footer-columnas">
+    <div class="columna">
+      <h2>Agricultura de Precisión</h2>
+      <p>Tienda de tecnología e insumos para medir, monitorear y gestionar cada sector del campo.</p>
+    </div>
+    <div class="columna">
+      <h2>Contacto</h2>
+      <ul>
+        <li><a href="mailto:bmrcampana@gmail.com">bmrcampana@gmail.com</a></li>
+        <li><a href="tel:+541145550001">+54 11 4555-0001</a></li>
+        <li><a href="https://wa.me/5491145550003">+54 9 11 4555-0003</a></li>
+        <li>Obelisco, CABA · Argentina</li>
+      </ul>
+    </div>
+    <div class="columna">
+      <h2>Seguinos</h2>
+      <p>@Agricultura_Presicion</p>
+      <div class="redes" aria-label="Redes sociales">
+        <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://x.com/" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+        <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://wa.me/5491145550003" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+  <p class="copyright">&copy; 2026 Agricultura de Precisión</p>
+</footer>
+<template id="plantilla-producto">
+  <article class="card">
+    <div class="foto-producto"></div>
+    <div class="card-info">
+      <p class="categoria"></p>
+      <h3></h3>
+      <p class="descripcion"></p>
+      <div class="precios"></div>
+      <p class="cuotas-producto" hidden></p>
+      <button type="button">
+        <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>
+        <span>Agregar al carrito</span>
+      </button>
+    </div>
+  </article>
+</template>
+<p id="aviso-carrito" class="solo-lectores" role="status"></p>
+<script src="js/productos.js" defer></script>
+<script src="js/carrito.js" defer></script>
+<script src="js/index.js" defer></script>
+</body>
+</html>

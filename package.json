@@ -1,0 +1,5 @@
+{
+  "name": "agricultura-de-precision",
+  "private": true,
+  "scripts": { "start": "node server.cjs" }
+}
