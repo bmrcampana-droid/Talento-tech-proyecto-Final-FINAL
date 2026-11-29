@@ -1,4 +1,4 @@
-﻿# Agricultura de Precisión
+# Agricultura de Precisión
 
 Proyecto final de Front End hecho con HTML, CSS y JavaScript.
 
@@ -10,7 +10,7 @@ El servidor entrega las páginas y la API propia en `GET /api/productos`. El cat
 
 ## Publicar en GitHub Pages
 
-Publicá la carpeta que contiene `index.html` y `catalogo.json`. GitHub Pages sirve archivos estáticos. Si `/api/productos` devuelve 404, la tienda carga `catalogo.json` desde la misma carpeta que la página. Si para la entrega el sitio publicado debe consumir una API activa, alojá el servidor Node.js en un servicio que lo ejecute.
+Publicá la carpeta que contiene `index.html` y `catalogo.json`. GitHub Pages sirve archivos estáticos. En GitHub Pages, la tienda carga `catalogo.json` desde la misma carpeta que la página. En desarrollo, la tienda consulta la API cuando se abre desde `localhost` o `127.0.0.1`. Si para la entrega el sitio publicado debe consumir una API activa, alojá el servidor Node.js en un servicio que lo ejecute.
 
 ## Probar la compra
 
