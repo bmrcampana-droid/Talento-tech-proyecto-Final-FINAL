@@ -8,6 +8,10 @@ Con Node.js instalado, ejecutá `npm start` o `node server.cjs` en la carpeta de
 
 El servidor entrega las páginas y la API propia en `GET /api/productos`. El catálogo de ejemplo se edita en `catalogo.json`. El inicio y el catálogo consultan ese endpoint mediante `fetch`. El carrito se guarda en el navegador mediante `localStorage`.
 
+## Publicar en GitHub Pages
+
+Publicá la carpeta que contiene `index.html` y `catalogo.json`. GitHub Pages sirve archivos estáticos. Si `/api/productos` devuelve 404, la tienda carga `catalogo.json` desde la misma carpeta que la página. Si para la entrega el sitio publicado debe consumir una API activa, alojá el servidor Node.js en un servicio que lo ejecute.
+
 ## Probar la compra
 
 Usá un nombre de ejemplo, un correo con formato válido y uno de estos números ficticios:

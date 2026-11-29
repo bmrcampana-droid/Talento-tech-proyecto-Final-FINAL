@@ -2,7 +2,11 @@
 let productos = [];
 
 async function cargarProductos() {
-  const respuesta = await fetch(URL_API);
+  let respuesta = await fetch(URL_API);
+  // GitHub Pages sirve el catálogo como archivo estático.
+  if (respuesta.status === 404) {
+    respuesta = await fetch("./catalogo.json");
+  }
   if (!respuesta.ok) {
     throw new Error("Error al consultar el catálogo: " + respuesta.status);
   }
